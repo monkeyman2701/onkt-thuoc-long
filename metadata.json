@@ -1,0 +1,6 @@
+{
+  "name": "Thuộc Lòng Lu-ca 2:1-21",
+  "description": "Ứng dụng giúp học thuộc lòng Phúc Âm Lu-ca 2:1-21 trong 4 ngày với chế độ đọc nghe, che chữ, flashcard và Giám khảo AI qua micro.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
